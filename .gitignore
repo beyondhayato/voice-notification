@@ -1,0 +1,5 @@
+# Voice files are biometric data — never commit them
+voices/
+*.wav
+*.m4a
+*.mp3
